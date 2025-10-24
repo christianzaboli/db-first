@@ -1,0 +1,16 @@
+esempio DB di automobili usate messe in vendita da un concessionario
+
+
+Autos
+
+ID  --  INT  -- UNIQUE, NOTNULL, AUTOINCREMENT, INDEX    -- PRIMARY KEY
+BRAND  --   VARCHAR(13)  --   NOTNULL
+YEAR  --    YEAR  --    NULL
+MILEAGE  -- VARCHAR(6)   --  
+CONDITION  --   VARCHAR(15)  --   NOTNULL
+NOTE  --    TEXT  --    NULL
+POWER  --  SMALLINT  -- NOTNULL
+PRICE  --   DECIMAL(6, 0)  --   NOTNULL
+CATEGORY  --    VARCHAR(15)  --   NOTNULL
+FUEL  --    VARCHAR(10)  --   NOTNULL
+COLOR  --   VARCHAR(10)  --   NULL
